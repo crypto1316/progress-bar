@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Portfolio Card</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      background: #f4f6f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .card {
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 25px;
+      width: 320px;
+    }
+    .icon i {
+      font-size: 22px;
+      margin: 10px;
+      color: #555;
+      transition: 0.3s;
+    }
+    .icon i:hover {
+      color: #007bff;
+    }
+    .skill {
+      text-align: left;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+
+    <!-- Name -->
+    <h4>Hashini.G</h4>
+    <p class="text-muted">Web Developer</p>
+
+    <!-- Description -->
+    <p>Passionate about creating clean and user-friendly websites.</p>
+
+    <!-- Skills -->
+    <div class="skill">
+      <small>HTML</small>
+      <div class="progress">
+        <div class="progress-bar bg-success" style="width: 90%">90%</div>
+      </div>
+
+      <small>CSS</small>
+      <div class="progress">
+        <div class="progress-bar bg-info" style="width: 80%">80%</div>
+      </div>
+
+      <small>JavaScript</small>
+      <div class="progress">
+        <div class="progress-bar bg-warning" style="width: 70%">70%</div>
+      </div>
+    </div>
+
+    <!-- Icons -->
+    <div class="icon mt-3">
+      <i class="fab fa-facebook"></i>
+      <i class="fab fa-instagram"></i>
+      <i class="fab fa-github"></i>
+      <i class="fab fa-linkedin"></i>
+    </div>
+
+  </div>
+
+</body>
+</html>
